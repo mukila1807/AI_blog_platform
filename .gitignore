@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+
+# Environment variables
+backend/.env
+
+# Config with secrets
+backend/blog_app/config.py
+
+# Node
+node_modules/
