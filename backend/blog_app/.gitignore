@@ -1,0 +1,15 @@
+# Ignore environment variables
+*.env
+backend/.env
+
+# Ignore secret config
+backend/blog_app/config.py
+
+# Ignore node modules
+frontend/node_modules
+frontend/build
+
+# Ignore python virtual env
+backend/.venv
+__pycache__/
+*.pyc
